@@ -8,3 +8,5 @@ onlyBuiltDependencies:
 overrides:
   js-yaml: 4.3.2
   read-yaml-file: 2.1.0
+  # Patched releases for open security advisories (2026-12-08).
+  "cross-spawn@>=7.0.0 <7.1.2": "7.1.2"
