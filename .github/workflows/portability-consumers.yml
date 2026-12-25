@@ -34,10 +34,10 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.3.37'
+          php-version: '8.3.38'
 
-      - name: Verify PHP 8.3.37
-        run: php -r 'if (PHP_VERSION_ID !== 80337) { fwrite(STDERR, "Expected PHP 8.3.37 (PHP_VERSION_ID 80337); got " . PHP_VERSION . " (PHP_VERSION_ID " . PHP_VERSION_ID . ")" . PHP_EOL); exit(1); }'
+      - name: Verify PHP 8.3.38
+        run: php -r 'if (PHP_VERSION_ID !== 80338) { fwrite(STDERR, "Expected PHP 8.3.38 (PHP_VERSION_ID 80338); got " . PHP_VERSION . " (PHP_VERSION_ID " . PHP_VERSION_ID . ")" . PHP_EOL); exit(1); }'
 
       - name: Run quality gates
         run: ./ci/quality/run-quality-gates.sh
